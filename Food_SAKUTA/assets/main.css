@@ -1,0 +1,121 @@
+    /* Cute Style */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fefefe;
+}
+
+nav {
+    border-bottom: 2px solid #f3f3f3;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ff6b6b !important;
+    transform: translateY(-2px);
+}
+
+.carousel-inner img {
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #ff6b6b, #f06595);
+    border: none;
+    border-radius: 25px;
+    padding: 6px 16px;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+h4 {
+    color: #444;
+    position: relative;
+    display: inline-block;
+}
+
+h4::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 50%;
+    height: 3px;
+    background: linear-gradient(90deg, #ff6b6b, #f06595);
+    border-radius: 3px;
+}
+
+.notification-badge {
+    font-size: 10px;
+    padding: 4px 6px;
+}        
+        /* Notification Badge */
+        .icon-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+        .notification-badge {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            font-size: 0.7rem;
+        }
+
+        /* Carousel Indicators Rounded */
+        .carousel-indicators [data-bs-target] {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #333;
+        }
+        .carousel-indicators .active {
+            background-color: gainsboro;
+        }
+        
+        .badge-custome{
+            background-color: forestgreen;
+        }
+    
+    section {
+      padding: 60px 0;
+    }
+    section h4 {
+      text-align: center;
+      margin-bottom: 1rem;
+      font-weight: bold;
+    }
+    section p {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+      color: #555;
+    }
+    footer {
+      background: #f8f9fa;
+      padding: 2rem 0;
+      text-align: center;
+      margin-top: 50px;
+    }
+    .contact-card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
